@@ -1,30 +1,39 @@
 package biblioteca.dominio;
 
-public class Revista extends Material  implements IPrestable{
+public class Revista extends Material implements IPrestable {
 
     private int numero;
-    
+
     public Revista(String titulo, String autor) {
+        this(titulo, autor, 0);
+    }
+
+    public Revista(String titulo, String autor, int numero) {
         super(titulo, autor);
+        this.numero = numero;
+    }
+
+    public int getNumero() {
+        return numero;
     }
 
     @Override
     public void mostrarInfo() {
-        System.out.println("Revista : " + titulo + " - Autor: " + autor);
+        System.out.println("Revista: " + titulo + " - Autor: " + autor + " - Nº: " + numero);
     }
 
-    public void usar (){
+    public void usar() {
         System.out.println("Hojear revista ");
-     }
+    }
 
     @Override
     public void prestar() {
-         System.out.println("Prestando revista ");
+        System.out.println("Prestando revista ");
     }
 
     @Override
     public void devolver() {
-         System.out.println("Devolviendo  revista ");
+        System.out.println("Devolviendo revista ");
     }
-    
+
 }

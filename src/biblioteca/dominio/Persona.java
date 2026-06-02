@@ -69,13 +69,11 @@ public class Persona implements Comparable<Persona> {
 
     @Override
     public String toString() {
-        // TODO Auto-generated method stub
         return "Nombre : " + this.nombre + " Apellido : " + this.apellido;
     }
 
     @Override
     public int compareTo(Persona o) {
-        // TODO Auto-generated method stub
         return this.apellido.compareTo(o.apellido);
     }
 
